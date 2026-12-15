@@ -1,4 +1,10 @@
-# TAVARDT Australia SEO Guard Action: CI/CD Search Regression Prevention
+<p align="center">
+  <a href="https://tools.tavardt.com/au/meta-tags-checker/">
+    <img src="https://ag.tavardt.com/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
+  </a>
+</p>
+
+# SEO Guard Action: CI/CD Search Regression Prevention
 
 [![Technical Audit](https://img.shields.io/badge/TAVARDT-Technical%20Audit-5b3cf5.svg)](https://tools.tavardt.com/au/meta-tags-checker/)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933.svg)](https://nodejs.org/)
@@ -105,4 +111,4 @@ Released under the MIT License. See [LICENSE](LICENSE) for full details.
 
 ***
 
-© 2026 TAVARDT Australia. All rights reserved.
+© 2026 TAVARDT. All rights reserved.
